@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="icon_pack" translatable="false">
+        <item>ic_phone</item>
+        <item>ic_messages</item>
+        <item>ic_camera</item>
+        <item>ic_gallery</item>
+        <item>ic_settings</item>
+        <item>ic_chrome</item>
+        <item>ic_youtube</item>
+        <item>ic_tiktok</item>
+        <item>ic_facebook</item>
+        <item>ic_messenger</item>
+        <item>ic_zalo</item>
+        <item>ic_instagram</item>
+        <item>ic_telegram</item>
+        <item>ic_discord</item>
+        <item>ic_spotify</item>
+        <item>ic_music</item>
+        <item>ic_maps</item>
+        <item>ic_clock</item>
+        <item>ic_calendar</item>
+        <item>ic_calculator</item>
+        <item>ic_weather</item>
+        <item>ic_notes</item>
+        <item>ic_files</item>
+        <item>ic_playstore</item>
+        <item>ic_gmail</item>
+        <item>ic_contacts</item>
+        <item>ic_game_space</item>
+        <item>ic_lien_quan</item>
+        <item>ic_pubg</item>
+        <item>ic_free_fire</item>
+        <item>ic_genshin</item>
+        <item>ic_roblox</item>
+        <item>ic_netflix</item>
+        <item>ic_shopee</item>
+        <item>ic_lazada</item>
+        <item>ic_momo</item>
+        <item>ic_banking</item>
+        <item>ic_grab</item>
+        <item>ic_capcut</item>
+        <item>ic_recorder</item>
+        <item>ic_flashlight</item>
+        <item>ic_security</item>
+        <item>ic_zfont</item>
+        <item>ic_themes</item>
+    </string-array>
+    <string-array name="wallpapers" translatable="false">
+        <item>wall_lock</item>
+        <item>wall_home</item>
+    </string-array>
+</resources>
